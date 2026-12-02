@@ -1663,7 +1663,7 @@
           <Single Name="SaveLocally" Type="bool">False</Single>
           <Single Name="CommunicationSettingFilter" Type="int">1</Single>
           <Single Name="CommunicationSettingSorting" Type="int">0</Single>
-          <Single Name="TrackingMode" Type="int">0</Single>
+          <Single Name="TrackingMode" Type="int">5</Single>
           <Single Name="GatewayGuid" Type="System.Guid">dffd8e23-f07c-4b7d-9b66-6338cb86fd4e</Single>
           <Single Name="Address" Type="{06bee84e-fb7b-460d-bdbc-36d334cb5380}" Method="IArchivable">
             <Array Name="Addr" Type="{9ba826d6-fdbc-4f85-99e6-e813fdd446c4}">
@@ -1671,10 +1671,16 @@
                 <Array Name="components" Type="byte">A+U=</Array>
               </Single>
               <Single Type="{9ba826d6-fdbc-4f85-99e6-e813fdd446c4}" Method="IArchivable">
-                <Array Name="components" Type="byte">IAI=</Array>
+                <Array Name="components" Type="byte">EAA=</Array>
               </Single>
               <Single Type="{9ba826d6-fdbc-4f85-99e6-e813fdd446c4}" Method="IArchivable">
-                <Array Name="components" Type="byte">4Ng=</Array>
+                <Array Name="components" Type="byte">Ldw=</Array>
+              </Single>
+              <Single Type="{9ba826d6-fdbc-4f85-99e6-e813fdd446c4}" Method="IArchivable">
+                <Array Name="components" Type="byte">wKg=</Array>
+              </Single>
+              <Single Type="{9ba826d6-fdbc-4f85-99e6-e813fdd446c4}" Method="IArchivable">
+                <Array Name="components" Type="byte">Rh4=</Array>
               </Single>
             </Array>
           </Single>
