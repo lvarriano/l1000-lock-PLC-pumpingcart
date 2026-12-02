@@ -15,7 +15,7 @@ VAR_GLOBAL
 	AINV7_MI AT %QW133 : WORD;
 
 	// 16 registers for Module_5 P2-16-AD-2 (143-158)
-	AINI1_MI AT %QW135 : WORD;
+	AINI1_MI AT %QW143 : WORD;
 
 	
 END_VAR

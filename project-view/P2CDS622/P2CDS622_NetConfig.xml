@@ -196,7 +196,7 @@
                         <Single Name="Default" Type="string">ET1: DHCP</Single>
                       </Single>
                       <Single Name="Identifier" Type="string">1000</Single>
-                      <Single Name="Value" Type="string">TRUE</Single>
+                      <Single Name="Value" Type="string">FALSE</Single>
                       <Single Name="Type" Type="string">BOOL</Single>
                       <Single Name="Default" Type="string">FALSE</Single>
                     </Single>
@@ -295,7 +295,7 @@
                         <Single Name="Default" Type="string">ET1: Adjust Ethernet Settings</Single>
                       </Single>
                       <Single Name="Identifier" Type="string">1004</Single>
-                      <Single Name="Value" Type="string">FALSE</Single>
+                      <Single Name="Value" Type="string">TRUE</Single>
                       <Single Name="Type" Type="string">BOOL</Single>
                       <Single Name="Default" Type="string">FALSE</Single>
                     </Single>
