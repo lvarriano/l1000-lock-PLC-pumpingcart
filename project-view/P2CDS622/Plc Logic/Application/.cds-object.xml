@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Single Type="{6198ad31-4b98-445c-927f-3258a0e82fe3}" Method="IArchivable">
+      <Single Name="IsRoot" Type="bool">False</Single>
+      <Single Name="MetaObject" Type="{81297157-7ec9-45ce-845e-84cab2b88ade}" Method="IArchivable">
+        <Single Name="Guid" Type="System.Guid">f1cd869c-aefe-44c1-adcf-a4c82f5efe12</Single>
+        <Single Name="ParentGuid" Type="System.Guid">47e9eb7e-32fa-4c78-8013-c0e0f38dcfce</Single>
+        <Single Name="Name" Type="string">Application</Single>
+        <Dictionary Type="{2c41fa04-1834-41c1-816e-303c7aa2c05b}" Name="Properties" />
+        <Single Name="TypeGuid" Type="System.Guid">639b491f-5557-464c-af91-1471bac9f549</Single>
+        <Null Name="EmbeddedTypeGuids" />
+      </Single>
+      <Single Name="Object" Type="{639b491f-5557-464c-af91-1471bac9f549}" Method="IArchivable">
+        <Single Name="DynamicMemory" Type="int">-1</Single>
+        <Single Name="DownloadContent" Type="bool">True</Single>
+        <Single Name="StopParentAppsOnException" Type="bool">False</Single>
+        <Single Name="GuidNetVarGVL" Type="System.Guid">4825f33a-92a1-4cfd-9f0b-c2ecb3d634f1</Single>
+        <Single Name="GuidMemSettings" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+        <Null Name="BootAppSettings" />
+        <Single Name="OverrideTargetMemorySizes" Type="bool">False</Single>
+        <Single Name="TargetInputSize" Type="int">0</Single>
+        <Single Name="TargetOutputSize" Type="int">0</Single>
+        <Single Name="TargetMemoryize" Type="int">0</Single>
+        <Single Name="StaticSize" Type="int">0</Single>
+        <Single Name="AllowUserDefinedStaticSize" Type="bool">False</Single>
+        <Single Name="X509CommonName" Type="string" />
+        <Single Name="X509EncryptionThumbprint" Type="string" />
+        <Null Name="X509EncryptionThumbprints" />
+        <Single Name="SignDownloadWithX509Certificate" Type="bool">False</Single>
+        <Single Name="FirmCode" Type="uint">0</Single>
+        <Single Name="ProductCode" Type="uint">0</Single>
+        <Single Name="KeepOnParentOnlineChange" Type="bool">False</Single>
+      </Single>
+      <Single Name="ParentSVNodeGuid" Type="System.Guid">47e9eb7e-32fa-4c78-8013-c0e0f38dcfce</Single>
+      <Array Name="Path" Type="string">
+        <Single Type="string">P2CDS622</Single>
+        <Single Type="string">Plc Logic</Single>
+      </Array>
+      <Single Name="Index" Type="int">-1</Single>
+    </Single>

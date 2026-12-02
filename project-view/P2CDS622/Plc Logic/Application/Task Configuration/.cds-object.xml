@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Single Type="{6198ad31-4b98-445c-927f-3258a0e82fe3}" Method="IArchivable">
+      <Single Name="IsRoot" Type="bool">False</Single>
+      <Single Name="MetaObject" Type="{81297157-7ec9-45ce-845e-84cab2b88ade}" Method="IArchivable">
+        <Single Name="Guid" Type="System.Guid">3be9ad61-80c3-4f50-bad1-aa2f16c59f14</Single>
+        <Single Name="ParentGuid" Type="System.Guid">f1cd869c-aefe-44c1-adcf-a4c82f5efe12</Single>
+        <Single Name="Name" Type="string">Task Configuration</Single>
+        <Dictionary Type="{2c41fa04-1834-41c1-816e-303c7aa2c05b}" Name="Properties" />
+        <Single Name="TypeGuid" Type="System.Guid">ae1de277-a207-4a28-9efb-456c06bd52f3</Single>
+        <Null Name="EmbeddedTypeGuids" />
+      </Single>
+      <Single Name="Object" Type="{ae1de277-a207-4a28-9efb-456c06bd52f3}" Method="IArchivable">
+        <Single Name="StackSize" Type="uint">0</Single>
+        <Single Name="UseConfigurableStackSize" Type="bool">False</Single>
+        <List Name="TaskConfigurationList" Type="{75fc8bb3-c744-4e99-b6eb-bb2796e19500}" />
+        <List Name="SystemEventList" Type="{7be1d5a4-d68c-4bc6-a7e5-e42a0ab42a09}" />
+        <Null Name="ExternalEventList" />
+        <Single Name="enum_guid" Type="System.Guid">75048936-7d60-5707-b083-d60a4a53ac44</Single>
+        <Single Name="jitter_distribution_guid" Type="System.Guid">65b73877-6488-5c1d-8942-2f89a63b05cb</Single>
+        <Single Name="task_struct_guid" Type="System.Guid">e1c5f60b-6d95-58a2-bce6-d91e078c9a0c</Single>
+        <Single Name="task_config_info_guid" Type="System.Guid">62df8fc9-dc62-54a6-8b35-71a74f60fbb4</Single>
+        <Single Name="task_global_vars_guid" Type="System.Guid">be5d3cdc-d16f-5aaf-a4e0-dc58f762f99a</Single>
+        <Single Name="setup_call_pou_guid" Type="System.Guid">77b04b26-c9fa-5538-b70e-a992b6305bb1</Single>
+        <Single Name="sys_setup_pou_guid" Type="System.Guid">d1fa322a-46d6-5221-b93f-404efa7f2768</Single>
+        <Single Name="profiler_global_vars_guid" Type="System.Guid">e5acd0e1-39e0-5575-ab54-c238dd86f020</Single>
+        <Single Name="profiler_init_code_guid" Type="System.Guid">49a54fec-7315-5a7e-bc44-b1784992e6d8</Single>
+        <Single Name="profiler_cycle_code_guid" Type="System.Guid">00b8be00-ab01-5f08-a6b7-26efd9851ed4</Single>
+        <Single Name="profiler_fb_guid" Type="System.Guid">35ed9ad8-76ec-5bd2-aff3-f8aac38e9fe9</Single>
+        <Single Name="profiler_method_reset_guid" Type="System.Guid">f08f3bd5-5af8-51cc-b3f9-976cfad0e21d</Single>
+        <Single Name="profiler_method_starttiming_guid" Type="System.Guid">508d076c-b435-56be-9c35-628812a2a749</Single>
+        <Single Name="profiler_method_stoptiming_guid" Type="System.Guid">ea3ee604-56c9-519d-8a2b-eb6d2db61001</Single>
+        <Single Name="profiler_iectaskgetprofiling_guid" Type="System.Guid">aeb3e898-3a89-5168-b570-c4a6d337fbdf</Single>
+        <Null Name="alSysEventList" />
+        <List2 Name="alTaskGroups">
+          <Single Type="{609a42d4-f974-4041-8548-f80e229ca5ed}" Method="IArchivable">
+            <Single Name="Groupname" Type="string">IEC-Tasks</Single>
+            <Single Name="Core" Type="int">-2</Single>
+            <Single Name="DefaultGroup" Type="bool">True</Single>
+            <Single Name="Editable" Type="bool">False</Single>
+          </Single>
+        </List2>
+        <Single Name="sysevents_global_vars_guid" Type="System.Guid">3e940a23-334f-5cc3-82ff-8637a5051a99</Single>
+        <Single Name="sysevents_functionsblock_guid" Type="System.Guid">f0b317e2-3472-5014-a9e8-493a594acd00</Single>
+        <Single Name="sysevents_fbinit_method_guid" Type="System.Guid">d8842d96-1101-50ab-9570-029a7804cee8</Single>
+        <Single Name="sysevents_fbexit_method_guid" Type="System.Guid">0a85fbb4-80bb-5f31-bec8-838e2960b082</Single>
+        <Single Name="sysevents_eventcallback_method_guid" Type="System.Guid">dc52d80f-f2c6-5e6c-8106-c3b363523416</Single>
+        <Single Name="sysevents_resetget_property_guid" Type="System.Guid">361657eb-3725-59b9-9fa6-37875b30c6a3</Single>
+        <Array Name="parent_tasks" Type="System.Guid" />
+        <Single Name="device_app" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+      </Single>
+      <Single Name="ParentSVNodeGuid" Type="System.Guid">f1cd869c-aefe-44c1-adcf-a4c82f5efe12</Single>
+      <Array Name="Path" Type="string">
+        <Single Type="string">P2CDS622</Single>
+        <Single Type="string">Plc Logic</Single>
+        <Single Type="string">Application</Single>
+      </Array>
+      <Single Name="Index" Type="int">-1</Single>
+    </Single>

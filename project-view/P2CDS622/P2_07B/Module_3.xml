@@ -1,0 +1,1573 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Single Type="{6198ad31-4b98-445c-927f-3258a0e82fe3}" Method="IArchivable">
+      <Single Name="IsRoot" Type="bool">False</Single>
+      <Single Name="MetaObject" Type="{81297157-7ec9-45ce-845e-84cab2b88ade}" Method="IArchivable">
+        <Single Name="Guid" Type="System.Guid">12ec6f1f-c566-4838-89e3-1ec9963fb3e1</Single>
+        <Single Name="ParentGuid" Type="System.Guid">c4aefb88-c47b-44ad-b277-03a00c3ba861</Single>
+        <Single Name="Name" Type="string">Module_3</Single>
+        <Dictionary Type="{2c41fa04-1834-41c1-816e-303c7aa2c05b}" Name="Properties">
+          <Entry>
+            <Key>
+              <Single Type="System.Guid">cdadfc2b-8598-4621-ad56-5b1df7db910f</Single>
+            </Key>
+            <Value>
+              <Single Type="{cdadfc2b-8598-4621-ad56-5b1df7db910f}" Method="IArchivable">
+                <Single Name="DeviceIdentification" Type="{05ee0b98-6639-4276-bc32-b75578b819ef}" Method="IArchivable">
+                  <Single Name="Type" Type="int">42103</Single>
+                  <Single Name="Id" Type="string">1767 2012</Single>
+                  <Single Name="Version" Type="string">0.0.7</Single>
+                  <Null Name="BaseName" />
+                </Single>
+              </Single>
+            </Value>
+          </Entry>
+        </Dictionary>
+        <Single Name="TypeGuid" Type="System.Guid">085766fd-043e-4545-8e8d-d651d56d5d3b</Single>
+        <Null Name="EmbeddedTypeGuids" />
+      </Single>
+      <Single Name="Object" Type="{085766fd-043e-4545-8e8d-d651d56d5d3b}" Method="IArchivable">
+        <Single Name="Device" Type="{225bfe47-7336-4dbc-9419-4105a7c831fa}" Method="IArchivable">
+          <Single Name="UniqueIdGenerator" Type="string">4201</Single>
+          <Null Name="TypeList" />
+          <Single Name="NeedsBusCycle" Type="bool">False</Single>
+          <Single Name="Id" Type="{05ee0b98-6639-4276-bc32-b75578b819ef}" Method="IArchivable">
+            <Single Name="Type" Type="int">42103</Single>
+            <Single Name="Id" Type="string">1767 2012</Single>
+            <Single Name="Version" Type="string">0.0.7</Single>
+            <Null Name="BaseName" />
+          </Single>
+          <Single Name="DefaultDeviceInfo" Type="{59a90934-c888-40db-a9df-306fcf36d75c}" Method="IArchivable">
+            <Single Name="Name" Type="string">P2-16TD2P</Single>
+            <Single Name="Description" Type="string">16pt. 12-24VDC Source Output </Single>
+            <Single Name="Vendor" Type="string">AutomationDirect.com</Single>
+            <Single Name="OrderNumber" Type="string">P2-16TD2P</Single>
+            <Array Name="Categories" Type="int">d6QAAA==</Array>
+            <Array Name="Families" Type="string" />
+            <Single Name="Custom" Type="string" />
+            <Single Name="DefaultInstanceName" Type="string">Module</Single>
+          </Single>
+          <Single Name="DeviceParameterSet" Type="{abc12bfe-e34e-4b2c-a058-42c6e7e03a13}" Method="IArchivable">
+            <List2 Name="Params" />
+            <Single Name="LmGuid" Type="System.Guid">a1bad4dd-2a6c-54e0-ae32-a2b52d27bd16</Single>
+            <Null Name="Sections" />
+            <Single Name="InitOnOnlineChange" Type="bool">False</Single>
+            <Single Name="AlwaysMapping" Type="bool">False</Single>
+            <Null Name="EditorName" />
+            <Single Name="AlwaysMappingMode" Type="{9d1b24fb-5845-4978-8458-564ca7830fec}">OnlyIfUnused</Single>
+            <Single Name="CreateBitChannels" Type="bool">False</Single>
+          </Single>
+          <Single Name="Disable" Type="bool">False</Single>
+          <Single Name="Exclude" Type="bool">False</Single>
+          <List Name="Connectors" Type="System.Collections.ArrayList" />
+          <Single Name="ConnectorList" Type="{52a6325f-063a-4748-86b6-ec8aa02d3232}" Method="IArchivable">
+            <List Name="InnerList" Type="System.Collections.ArrayList">
+              <Single Type="{850f737d-2abf-45f4-89c1-63ed6b29593d}" Method="IArchivable">
+                <Single Name="VisibleInterfaceName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                  <Single Name="Default" Type="string">Facts.Backplane</Single>
+                </Single>
+                <Single Name="ConnectorObjectGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+                <Single Name="IsExplicit" Type="bool">False</Single>
+                <Single Name="ModuleType" Type="ushort">39101</Single>
+                <Single Name="Interface" Type="string">Facts.Backplane</Single>
+                <Single Name="Role" Type="{6827a808-5967-49c4-a827-10f6c446e075}">Child</Single>
+                <Single Name="ConnectorId" Type="int">1</Single>
+                <Single Name="Hostpath" Type="int">-1</Single>
+                <Single Name="Adapters" Type="{1da2f14a-1c63-4268-9171-3b6869b8ccd6}" Method="IArchivable">
+                  <List Name="Adapters" Type="System.Collections.ArrayList">
+                    <Single Type="{6d49a564-d0d1-4914-86ee-4465387ab144}" Method="IArchivable">
+                      <Single Name="AllowEmptySlot" Type="bool">False</Single>
+                      <Array Name="DefaultModules" Type="{05ee0b98-6639-4276-bc32-b75578b819ef}" />
+                      <Array Name="Modules" Type="System.Guid">
+                        <Single Type="System.Guid">c4aefb88-c47b-44ad-b277-03a00c3ba861</Single>
+                      </Array>
+                      <Single Name="IncludeSlotNumber" Type="bool">False</Single>
+                      <Single Name="StartSlotNumber" Type="uint">0</Single>
+                      <Null Name="SlotNames" />
+                      <Single Name="HiddenSlot" Type="bool">False</Single>
+                    </Single>
+                  </List>
+                </Single>
+                <Single Name="HostParameterSet" Type="{abc12bfe-e34e-4b2c-a058-42c6e7e03a13}" Method="IArchivable">
+                  <List2 Name="Params" />
+                  <Single Name="LmGuid" Type="System.Guid">84a363d1-a032-5595-b832-7084016c522e</Single>
+                  <Null Name="Sections" />
+                  <Single Name="InitOnOnlineChange" Type="bool">False</Single>
+                  <Single Name="AlwaysMapping" Type="bool">False</Single>
+                  <Null Name="EditorName" />
+                  <Single Name="AlwaysMappingMode" Type="{9d1b24fb-5845-4978-8458-564ca7830fec}">OnlyIfUnused</Single>
+                  <Single Name="CreateBitChannels" Type="bool">False</Single>
+                </Single>
+                <Single Name="BusCycleTaskGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+                <Single Name="DriverInfo" Type="{4f958885-8d0a-4b58-83b6-29cfd1c9cfca}" Method="IArchivable">
+                  <List Name="RequiredLibs" Type="System.Collections.ArrayList" />
+                  <Null Name="RequiredTasks" />
+                  <Single Name="NeedsBusCycle" Type="bool">False</Single>
+                  <Single Name="BusCycleTask" Type="string" />
+                  <Single Name="IoApp" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+                  <Single Name="IoAppSet" Type="bool">False</Single>
+                  <Array Name="PositionIds" Type="long">BBAAAAAAAAAFEAAAAAAAAAYQAAAAAAAA</Array>
+                  <Single Name="UseSlowestTask" Type="bool">False</Single>
+                  <Single Name="NeedsBusCycleBeforeRead" Type="bool">False</Single>
+                  <Single Name="GenerateForceVariables" Type="bool">False</Single>
+                  <Single Name="EnableDiagnosis" Type="bool">False</Single>
+                  <Single Name="AdditionalParameterSetting" Type="uint">0</Single>
+                  <Single Name="ShowWarningsAsErrors" Type="bool">False</Single>
+                  <Single Name="DiagnosisCheckboxMode" Type="{96a7290c-b036-44e1-a965-c279cddf134b}">Enabled</Single>
+                  <Single Name="SkipOverlapCheck" Type="bool">False</Single>
+                  <Single Name="SymbolicAccessMode" Type="{866ccdec-84a7-4590-aeab-383c7bd79437}">Disabled</Single>
+                  <Single Name="OnlineChangeDevice" Type="{e1779e08-585f-4d22-83e1-f36476fd1df5}">Hidden</Single>
+                  <Single Name="SupportOnlineChange" Type="bool">False</Single>
+                  <Single Name="DeviceScanSupported" Type="bool">False</Single>
+                  <Single Name="DeviceNominateSupported" Type="bool">False</Single>
+                  <Single Name="DeviceIdentifySupported" Type="bool">False</Single>
+                  <Single Name="DeviceUploadDescriptionSupported" Type="bool">False</Single>
+                  <Single Name="UpdateIOsInStop" Type="bool">False</Single>
+                  <Single Name="StopResetBehaviourSetting" Type="{f333ad6d-dc68-4baa-a3a3-20be74eb2e18}">KeepCurrentValues</Single>
+                  <Single Name="StopResetBehaviourUserProgram" Type="string" />
+                  <Single Name="BusCycleTaskGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+                  <Single Name="PlcAlwaysMapping" Type="bool">False</Single>
+                  <Single Name="PlCAlwaysMappingMode" Type="{9d1b24fb-5845-4978-8458-564ca7830fec}">OnlyIfUnused</Single>
+                </Single>
+                <List Name="CustomItems" Type="{7d23305a-7bb9-46e6-b58b-01ea5694add1}" />
+                <Single Name="ModuleId" Type="int">-1</Single>
+                <Null Name="IoUpdateTask" />
+                <List Name="AdditionalInterfaces" Type="System.Collections.ArrayList" />
+                <List Name="Constraints" Type="System.Collections.ArrayList" />
+                <Single Name="hideInStatusPage" Type="bool">False</Single>
+                <Single Name="updateAllowed" Type="bool">True</Single>
+                <Single Name="fixedInputAddress" Type="string" />
+                <Single Name="fixedOutputAddress" Type="string" />
+                <Single Name="DownloadParamsDevDescOrder" Type="bool">False</Single>
+                <List Name="AllowOnlyDevices" Type="System.Collections.ArrayList" />
+                <Single Name="InitialStatusFlag" Type="uint">1</Single>
+                <Single Name="UseBlobInitConst" Type="bool">False</Single>
+                <Single Name="AlwaysMappingMode" Type="{9d1b24fb-5845-4978-8458-564ca7830fec}">OnlyIfUnused</Single>
+                <Single Name="ConnectorGroup" Type="uint">0</Single>
+                <Array Name="AllowedPages" Type="string" />
+                <Single Name="AlwaysMapping" Type="bool">False</Single>
+                <Single Name="Client" Type="string" />
+                <Single Name="MaxInputSize" Type="uint">0</Single>
+                <Single Name="MaxOutputSize" Type="uint">0</Single>
+                <Single Name="MaxInOutputSize" Type="uint">0</Single>
+                <Single Name="ClientTypeGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+                <Single Name="ClientConnectorInterface" Type="string" />
+                <Single Name="ClientConnectorId" Type="int">-1</Single>
+                <Single Name="AlwaysMappingDisabled" Type="bool">False</Single>
+              </Single>
+              <Single Type="{850f737d-2abf-45f4-89c1-63ed6b29593d}" Method="IArchivable">
+                <Single Name="VisibleInterfaceName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                  <Single Name="Namespace" Type="string">local</Single>
+                  <Single Name="Identifier" Type="string">InterfaceName2</Single>
+                  <Single Name="Default" Type="string">P2-16TD2P</Single>
+                </Single>
+                <Single Name="ConnectorObjectGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+                <Single Name="IsExplicit" Type="bool">False</Single>
+                <Single Name="ModuleType" Type="ushort">42103</Single>
+                <Single Name="Interface" Type="string">local.myInternalModuleConnector</Single>
+                <Single Name="Role" Type="{6827a808-5967-49c4-a827-10f6c446e075}">Parent</Single>
+                <Single Name="ConnectorId" Type="int">2</Single>
+                <Single Name="Hostpath" Type="int">1</Single>
+                <Single Name="Adapters" Type="{1da2f14a-1c63-4268-9171-3b6869b8ccd6}" Method="IArchivable">
+                  <List Name="Adapters" Type="System.Collections.ArrayList" />
+                </Single>
+                <Single Name="HostParameterSet" Type="{abc12bfe-e34e-4b2c-a058-42c6e7e03a13}" Method="IArchivable">
+                  <List2 Name="Params">
+                    <Single Type="{8c994079-f3c6-4484-9643-9258628feecd}" Method="IArchivable">
+                      <Single Name="Id" Type="uint">1000</Single>
+                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                      <Single Name="DalaElement" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                        <Null Name="FilterFlags" />
+                        <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                        <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                        <Single Name="PositionId" Type="long">4106</Single>
+                        <Single Name="EditorPositionId" Type="long">4107</Single>
+                        <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                          <Single Name="Namespace" Type="string">local</Single>
+                          <Single Name="Identifier" Type="string">moduleId</Single>
+                          <Single Name="Default" Type="string">ModuleId</Single>
+                        </Single>
+                        <Single Name="Identifier" Type="string">1000</Single>
+                        <Single Name="Value" Type="string">336134232</Single>
+                        <Single Name="Type" Type="string">DWORD</Single>
+                        <Single Name="Default" Type="string">336134232</Single>
+                      </Single>
+                      <Single Name="ParamType" Type="string">std:DWORD</Single>
+                      <Single Name="IndexInDevDesc" Type="long">0</Single>
+                    </Single>
+                    <Single Type="{8c994079-f3c6-4484-9643-9258628feecd}" Method="IArchivable">
+                      <Single Name="Id" Type="uint">1001</Single>
+                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                      <Single Name="DalaElement" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                        <Null Name="FilterFlags" />
+                        <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                        <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                        <Single Name="PositionId" Type="long">4108</Single>
+                        <Single Name="EditorPositionId" Type="long">4109</Single>
+                        <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                          <Single Name="Namespace" Type="string">local</Single>
+                          <Single Name="Identifier" Type="string">moduleDi</Single>
+                          <Single Name="Default" Type="string">NumModuleDigitalInputBytes</Single>
+                        </Single>
+                        <Single Name="Identifier" Type="string">1001</Single>
+                        <Single Name="Value" Type="string">0</Single>
+                        <Single Name="Type" Type="string">WORD</Single>
+                        <Single Name="Default" Type="string">0</Single>
+                      </Single>
+                      <Single Name="ParamType" Type="string">std:WORD</Single>
+                      <Single Name="IndexInDevDesc" Type="long">1</Single>
+                    </Single>
+                    <Single Type="{8c994079-f3c6-4484-9643-9258628feecd}" Method="IArchivable">
+                      <Single Name="Id" Type="uint">1002</Single>
+                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                      <Single Name="DalaElement" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                        <Null Name="FilterFlags" />
+                        <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                        <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                        <Single Name="PositionId" Type="long">4110</Single>
+                        <Single Name="EditorPositionId" Type="long">4111</Single>
+                        <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                          <Single Name="Namespace" Type="string">local</Single>
+                          <Single Name="Identifier" Type="string">moduleDo</Single>
+                          <Single Name="Default" Type="string">NumModuleDigitalOutputBytes</Single>
+                        </Single>
+                        <Single Name="Identifier" Type="string">1002</Single>
+                        <Single Name="Value" Type="string">2</Single>
+                        <Single Name="Type" Type="string">WORD</Single>
+                        <Single Name="Default" Type="string">2</Single>
+                      </Single>
+                      <Single Name="ParamType" Type="string">std:WORD</Single>
+                      <Single Name="IndexInDevDesc" Type="long">2</Single>
+                    </Single>
+                    <Single Type="{8c994079-f3c6-4484-9643-9258628feecd}" Method="IArchivable">
+                      <Single Name="Id" Type="uint">1003</Single>
+                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                      <Single Name="DalaElement" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                        <Null Name="FilterFlags" />
+                        <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                        <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                        <Single Name="PositionId" Type="long">4112</Single>
+                        <Single Name="EditorPositionId" Type="long">4113</Single>
+                        <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                          <Single Name="Namespace" Type="string">local</Single>
+                          <Single Name="Identifier" Type="string">moduleAi</Single>
+                          <Single Name="Default" Type="string">NumModuleAnalogInputBytes</Single>
+                        </Single>
+                        <Single Name="Identifier" Type="string">1003</Single>
+                        <Single Name="Value" Type="string">0</Single>
+                        <Single Name="Type" Type="string">WORD</Single>
+                        <Single Name="Default" Type="string">0</Single>
+                      </Single>
+                      <Single Name="ParamType" Type="string">std:WORD</Single>
+                      <Single Name="IndexInDevDesc" Type="long">3</Single>
+                    </Single>
+                    <Single Type="{8c994079-f3c6-4484-9643-9258628feecd}" Method="IArchivable">
+                      <Single Name="Id" Type="uint">1004</Single>
+                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                      <Single Name="DalaElement" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                        <Null Name="FilterFlags" />
+                        <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                        <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                        <Single Name="PositionId" Type="long">4114</Single>
+                        <Single Name="EditorPositionId" Type="long">4115</Single>
+                        <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                          <Single Name="Namespace" Type="string">local</Single>
+                          <Single Name="Identifier" Type="string">moduleAo</Single>
+                          <Single Name="Default" Type="string">NumModuleAnalogOutputBytes</Single>
+                        </Single>
+                        <Single Name="Identifier" Type="string">1004</Single>
+                        <Single Name="Value" Type="string">0</Single>
+                        <Single Name="Type" Type="string">WORD</Single>
+                        <Single Name="Default" Type="string">0</Single>
+                      </Single>
+                      <Single Name="ParamType" Type="string">std:WORD</Single>
+                      <Single Name="IndexInDevDesc" Type="long">4</Single>
+                    </Single>
+                    <Single Type="{8c994079-f3c6-4484-9643-9258628feecd}" Method="IArchivable">
+                      <Single Name="Id" Type="uint">1005</Single>
+                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                      <Single Name="DalaElement" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                        <Null Name="FilterFlags" />
+                        <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                        <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                        <Single Name="PositionId" Type="long">4116</Single>
+                        <Single Name="EditorPositionId" Type="long">4117</Single>
+                        <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                          <Single Name="Namespace" Type="string">local</Single>
+                          <Single Name="Identifier" Type="string">moduleMst</Single>
+                          <Single Name="Default" Type="string">NumModuleMstBytes</Single>
+                        </Single>
+                        <Single Name="Identifier" Type="string">1005</Single>
+                        <Single Name="Value" Type="string">3</Single>
+                        <Single Name="Type" Type="string">WORD</Single>
+                        <Single Name="Default" Type="string">3</Single>
+                      </Single>
+                      <Single Name="ParamType" Type="string">std:WORD</Single>
+                      <Single Name="IndexInDevDesc" Type="long">5</Single>
+                    </Single>
+                    <Single Type="{8c994079-f3c6-4484-9643-9258628feecd}" Method="IArchivable">
+                      <Single Name="Id" Type="uint">1006</Single>
+                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                      <Single Name="DalaElement" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                        <Null Name="FilterFlags" />
+                        <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                        <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">None</Single>
+                        <Single Name="PositionId" Type="long">4118</Single>
+                        <Single Name="EditorPositionId" Type="long">4119</Single>
+                        <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                          <Single Name="Namespace" Type="string">local</Single>
+                          <Single Name="Identifier" Type="string">moduleConfig</Single>
+                          <Single Name="Default" Type="string">NumModuleConfigBytes</Single>
+                        </Single>
+                        <Single Name="Identifier" Type="string">1006</Single>
+                        <Single Name="Value" Type="string">0</Single>
+                        <Single Name="Type" Type="string">WORD</Single>
+                        <Single Name="Default" Type="string">0</Single>
+                      </Single>
+                      <Single Name="ParamType" Type="string">std:WORD</Single>
+                      <Single Name="IndexInDevDesc" Type="long">6</Single>
+                    </Single>
+                    <Single Type="{8c994079-f3c6-4484-9643-9258628feecd}" Method="IArchivable">
+                      <Single Name="Id" Type="uint">2001</Single>
+                      <Single Name="ChannelType" Type="{abf9b454-3972-4b82-88a2-feef15a02f10}">Output</Single>
+                      <Single Name="DalaElement" Type="{87130527-d8a8-4a3f-a43d-fabaec05f356}" Method="IArchivable">
+                        <Single Name="SubElements" Type="{45b6f676-61a0-4c78-a679-8c725851fa1e}" Method="IArchivable">
+                          <List2 Name="elements">
+                            <Single Type="{bd387d12-7a68-42ff-9fa4-1e4e26e0dc37}" Method="IArchivable">
+                              <Single Name="SubElements" Type="{45b6f676-61a0-4c78-a679-8c725851fa1e}" Method="IArchivable">
+                                <List2 Name="elements">
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4124</Single>
+                                    <Single Name="EditorPositionId" Type="long">4125</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte1.Bit0</Single>
+                                      <Single Name="Default" Type="string">Ch1</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit0</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte1.Bit0</Single>
+                                        <Single Name="Default" Type="string">Ch1</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit0</Single>
+                                      <Single Name="Value" Type="string">0</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                      <Single Name="Default" Type="string">0</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                    <Single Name="Default" Type="string">0</Single>
+                                    <Single Name="Value" Type="string">0</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4126</Single>
+                                    <Single Name="EditorPositionId" Type="long">4127</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte1.Bit1</Single>
+                                      <Single Name="Default" Type="string">Ch2</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit1</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte1.Bit1</Single>
+                                        <Single Name="Default" Type="string">Ch2</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit1</Single>
+                                      <Single Name="Value" Type="string">0</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                      <Single Name="Default" Type="string">0</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                    <Single Name="Default" Type="string">0</Single>
+                                    <Single Name="Value" Type="string">0</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4128</Single>
+                                    <Single Name="EditorPositionId" Type="long">4129</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte1.Bit2</Single>
+                                      <Single Name="Default" Type="string">Ch3</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit2</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte1.Bit2</Single>
+                                        <Single Name="Default" Type="string">Ch3</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit2</Single>
+                                      <Single Name="Value" Type="string">0</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                      <Single Name="Default" Type="string">0</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                    <Single Name="Default" Type="string">0</Single>
+                                    <Single Name="Value" Type="string">0</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4130</Single>
+                                    <Single Name="EditorPositionId" Type="long">4131</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte1.Bit3</Single>
+                                      <Single Name="Default" Type="string">Ch4</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit3</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte1.Bit3</Single>
+                                        <Single Name="Default" Type="string">Ch4</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit3</Single>
+                                      <Single Name="Value" Type="string">0</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                      <Single Name="Default" Type="string">0</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                    <Single Name="Default" Type="string">0</Single>
+                                    <Single Name="Value" Type="string">0</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4132</Single>
+                                    <Single Name="EditorPositionId" Type="long">4133</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte1.Bit4</Single>
+                                      <Single Name="Default" Type="string">Ch5</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit4</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte1.Bit4</Single>
+                                        <Single Name="Default" Type="string">Ch5</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit4</Single>
+                                      <Single Name="Value" Type="string">0</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                      <Single Name="Default" Type="string">0</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                    <Single Name="Default" Type="string">0</Single>
+                                    <Single Name="Value" Type="string">0</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4134</Single>
+                                    <Single Name="EditorPositionId" Type="long">4135</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte1.Bit5</Single>
+                                      <Single Name="Default" Type="string">Ch6</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit5</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte1.Bit5</Single>
+                                        <Single Name="Default" Type="string">Ch6</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit5</Single>
+                                      <Single Name="Value" Type="string">0</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                      <Single Name="Default" Type="string">0</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                    <Single Name="Default" Type="string">0</Single>
+                                    <Single Name="Value" Type="string">0</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4136</Single>
+                                    <Single Name="EditorPositionId" Type="long">4137</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte1.Bit6</Single>
+                                      <Single Name="Default" Type="string">Ch7</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit6</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte1.Bit6</Single>
+                                        <Single Name="Default" Type="string">Ch7</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit6</Single>
+                                      <Single Name="Value" Type="string">0</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                      <Single Name="Default" Type="string">0</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                    <Single Name="Default" Type="string">0</Single>
+                                    <Single Name="Value" Type="string">0</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4138</Single>
+                                    <Single Name="EditorPositionId" Type="long">4139</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte1.Bit7</Single>
+                                      <Single Name="Default" Type="string">Ch8</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit7</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte1.Bit7</Single>
+                                        <Single Name="Default" Type="string">Ch8</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit7</Single>
+                                      <Single Name="Value" Type="string">0</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                      <Single Name="Default" Type="string">0</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                    <Single Name="Default" Type="string">0</Single>
+                                    <Single Name="Value" Type="string">0</Single>
+                                  </Single>
+                                </List2>
+                              </Single>
+                              <Null Name="FilterFlags" />
+                              <Single Name="PositionId" Type="long">4122</Single>
+                              <Single Name="EditorPositionId" Type="long">4123</Single>
+                              <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                <Single Name="Namespace" Type="string">local</Single>
+                                <Single Name="Identifier" Type="string">TDiscreteOutputChannels.Byte0</Single>
+                                <Single Name="Default" Type="string">Ch 1-8</Single>
+                              </Single>
+                              <Single Name="Identifier" Type="string">Byte0</Single>
+                              <Single Name="BaseType" Type="string">BYTE</Single>
+                            </Single>
+                            <Single Type="{bd387d12-7a68-42ff-9fa4-1e4e26e0dc37}" Method="IArchivable">
+                              <Single Name="SubElements" Type="{45b6f676-61a0-4c78-a679-8c725851fa1e}" Method="IArchivable">
+                                <List2 Name="elements">
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4142</Single>
+                                    <Single Name="EditorPositionId" Type="long">4143</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte2.Bit0</Single>
+                                      <Single Name="Default" Type="string">Ch9</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit0</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte2.Bit0</Single>
+                                        <Single Name="Default" Type="string">Ch9</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit0</Single>
+                                      <Single Name="Value" Type="string">0</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                      <Single Name="Default" Type="string">0</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                    <Single Name="Default" Type="string">0</Single>
+                                    <Single Name="Value" Type="string">0</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4144</Single>
+                                    <Single Name="EditorPositionId" Type="long">4145</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte2.Bit1</Single>
+                                      <Single Name="Default" Type="string">Ch10</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit1</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte2.Bit1</Single>
+                                        <Single Name="Default" Type="string">Ch10</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit1</Single>
+                                      <Single Name="Value" Type="string">0</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                      <Single Name="Default" Type="string">0</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                    <Single Name="Default" Type="string">0</Single>
+                                    <Single Name="Value" Type="string">0</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4146</Single>
+                                    <Single Name="EditorPositionId" Type="long">4147</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte2.Bit2</Single>
+                                      <Single Name="Default" Type="string">Ch11</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit2</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte2.Bit2</Single>
+                                        <Single Name="Default" Type="string">Ch11</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit2</Single>
+                                      <Single Name="Value" Type="string">0</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                      <Single Name="Default" Type="string">0</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                    <Single Name="Default" Type="string">0</Single>
+                                    <Single Name="Value" Type="string">0</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4148</Single>
+                                    <Single Name="EditorPositionId" Type="long">4149</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte2.Bit3</Single>
+                                      <Single Name="Default" Type="string">Ch12</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit3</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte2.Bit3</Single>
+                                        <Single Name="Default" Type="string">Ch12</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit3</Single>
+                                      <Single Name="Value" Type="string">0</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                      <Single Name="Default" Type="string">0</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                    <Single Name="Default" Type="string">0</Single>
+                                    <Single Name="Value" Type="string">0</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4150</Single>
+                                    <Single Name="EditorPositionId" Type="long">4151</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte2.Bit4</Single>
+                                      <Single Name="Default" Type="string">Ch13</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit4</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte2.Bit4</Single>
+                                        <Single Name="Default" Type="string">Ch13</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit4</Single>
+                                      <Single Name="Value" Type="string">0</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                      <Single Name="Default" Type="string">0</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                    <Single Name="Default" Type="string">0</Single>
+                                    <Single Name="Value" Type="string">0</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4152</Single>
+                                    <Single Name="EditorPositionId" Type="long">4153</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte2.Bit5</Single>
+                                      <Single Name="Default" Type="string">Ch14</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit5</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte2.Bit5</Single>
+                                        <Single Name="Default" Type="string">Ch14</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit5</Single>
+                                      <Single Name="Value" Type="string">0</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                      <Single Name="Default" Type="string">0</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                    <Single Name="Default" Type="string">0</Single>
+                                    <Single Name="Value" Type="string">0</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4154</Single>
+                                    <Single Name="EditorPositionId" Type="long">4155</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte2.Bit6</Single>
+                                      <Single Name="Default" Type="string">Ch15</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit6</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte2.Bit6</Single>
+                                        <Single Name="Default" Type="string">Ch15</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit6</Single>
+                                      <Single Name="Value" Type="string">0</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                      <Single Name="Default" Type="string">0</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                    <Single Name="Default" Type="string">0</Single>
+                                    <Single Name="Value" Type="string">0</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4156</Single>
+                                    <Single Name="EditorPositionId" Type="long">4157</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte2.Bit7</Single>
+                                      <Single Name="Default" Type="string">Ch16</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit7</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">16Td2pDiscreteOutputByte2.Bit7</Single>
+                                        <Single Name="Default" Type="string">Ch16</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit7</Single>
+                                      <Single Name="Value" Type="string">0</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                      <Single Name="Default" Type="string">0</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                    <Single Name="Default" Type="string">0</Single>
+                                    <Single Name="Value" Type="string">0</Single>
+                                  </Single>
+                                </List2>
+                              </Single>
+                              <Null Name="FilterFlags" />
+                              <Single Name="PositionId" Type="long">4140</Single>
+                              <Single Name="EditorPositionId" Type="long">4141</Single>
+                              <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                <Single Name="Namespace" Type="string">local</Single>
+                                <Single Name="Identifier" Type="string">TDiscreteOutputChannels.Byte1</Single>
+                                <Single Name="Default" Type="string">Ch 9-16</Single>
+                              </Single>
+                              <Single Name="Identifier" Type="string">Byte1</Single>
+                              <Single Name="BaseType" Type="string">BYTE</Single>
+                            </Single>
+                          </List2>
+                        </Single>
+                        <Null Name="FilterFlags" />
+                        <Single Name="PositionId" Type="long">4120</Single>
+                        <Single Name="EditorPositionId" Type="long">4121</Single>
+                        <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                          <Single Name="Namespace" Type="string">local</Single>
+                          <Single Name="Identifier" Type="string">out</Single>
+                          <Single Name="Default" Type="string">Channels</Single>
+                        </Single>
+                        <Single Name="Identifier" Type="string">2001</Single>
+                        <Single Name="TypeName" Type="string">TDiscreteOutputChannels</Single>
+                        <Single Name="LmStructTypeGuid" Type="System.Guid">98dac000-b4ab-5216-9237-d21dd2dc4377</Single>
+                      </Single>
+                      <Single Name="ParamType" Type="string">localTypes:TDiscreteOutputChannels</Single>
+                      <Single Name="IndexInDevDesc" Type="long">7</Single>
+                    </Single>
+                    <Single Type="{8c994079-f3c6-4484-9643-9258628feecd}" Method="IArchivable">
+                      <Single Name="Id" Type="uint">4000</Single>
+                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                      <Single Name="ChannelType" Type="{abf9b454-3972-4b82-88a2-feef15a02f10}">Input</Single>
+                      <Single Name="DalaElement" Type="{87130527-d8a8-4a3f-a43d-fabaec05f356}" Method="IArchivable">
+                        <Single Name="SubElements" Type="{45b6f676-61a0-4c78-a679-8c725851fa1e}" Method="IArchivable">
+                          <List2 Name="elements">
+                            <Single Type="{bd387d12-7a68-42ff-9fa4-1e4e26e0dc37}" Method="IArchivable">
+                              <Single Name="SubElements" Type="{45b6f676-61a0-4c78-a679-8c725851fa1e}" Method="IArchivable">
+                                <List2 Name="elements">
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4162</Single>
+                                    <Single Name="EditorPositionId" Type="long">4163</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel1_8.Bit0</Single>
+                                      <Single Name="Default" Type="string">Fault Output 1</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit0</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel1_8.Bit0</Single>
+                                        <Single Name="Default" Type="string">Fault Output 1</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit0</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4164</Single>
+                                    <Single Name="EditorPositionId" Type="long">4165</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel1_8.Bit1</Single>
+                                      <Single Name="Default" Type="string">Fault Output 2</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit1</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel1_8.Bit1</Single>
+                                        <Single Name="Default" Type="string">Fault Output 2</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit1</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4166</Single>
+                                    <Single Name="EditorPositionId" Type="long">4167</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel1_8.Bit2</Single>
+                                      <Single Name="Default" Type="string">Fault Output 3</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit2</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel1_8.Bit2</Single>
+                                        <Single Name="Default" Type="string">Fault Output 3</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit2</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4168</Single>
+                                    <Single Name="EditorPositionId" Type="long">4169</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel1_8.Bit3</Single>
+                                      <Single Name="Default" Type="string">Fault Output 4</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit3</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel1_8.Bit3</Single>
+                                        <Single Name="Default" Type="string">Fault Output 4</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit3</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4170</Single>
+                                    <Single Name="EditorPositionId" Type="long">4171</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel1_8.Bit4</Single>
+                                      <Single Name="Default" Type="string">Fault Output 5</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit4</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel1_8.Bit4</Single>
+                                        <Single Name="Default" Type="string">Fault Output 5</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit4</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4172</Single>
+                                    <Single Name="EditorPositionId" Type="long">4173</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel1_8.Bit5</Single>
+                                      <Single Name="Default" Type="string">Fault Output 6</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit5</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel1_8.Bit5</Single>
+                                        <Single Name="Default" Type="string">Fault Output 6</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit5</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4174</Single>
+                                    <Single Name="EditorPositionId" Type="long">4175</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel1_8.Bit6</Single>
+                                      <Single Name="Default" Type="string">Fault Output 7</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit6</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel1_8.Bit6</Single>
+                                        <Single Name="Default" Type="string">Fault Output 7</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit6</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4176</Single>
+                                    <Single Name="EditorPositionId" Type="long">4177</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel1_8.Bit7</Single>
+                                      <Single Name="Default" Type="string">Fault Output 8</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit7</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel1_8.Bit7</Single>
+                                        <Single Name="Default" Type="string">Fault Output 8</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit7</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                  </Single>
+                                </List2>
+                              </Single>
+                              <Null Name="FilterFlags" />
+                              <Single Name="PositionId" Type="long">4160</Single>
+                              <Single Name="EditorPositionId" Type="long">4161</Single>
+                              <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                <Single Name="Namespace" Type="string">local</Single>
+                                <Single Name="Identifier" Type="string">TDiscreteOutputStatus.Byte0</Single>
+                                <Single Name="Default" Type="string">Fault Output Ch. 1-8</Single>
+                              </Single>
+                              <Single Name="Identifier" Type="string">Byte0</Single>
+                              <Single Name="BaseType" Type="string">BYTE</Single>
+                            </Single>
+                            <Single Type="{bd387d12-7a68-42ff-9fa4-1e4e26e0dc37}" Method="IArchivable">
+                              <Single Name="SubElements" Type="{45b6f676-61a0-4c78-a679-8c725851fa1e}" Method="IArchivable">
+                                <List2 Name="elements">
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4180</Single>
+                                    <Single Name="EditorPositionId" Type="long">4181</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel9_16.Bit0</Single>
+                                      <Single Name="Default" Type="string">Fault Output 9</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit0</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel9_16.Bit0</Single>
+                                        <Single Name="Default" Type="string">Fault Output 9</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit0</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4182</Single>
+                                    <Single Name="EditorPositionId" Type="long">4183</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel9_16.Bit1</Single>
+                                      <Single Name="Default" Type="string">Fault Output 10</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit1</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel9_16.Bit1</Single>
+                                        <Single Name="Default" Type="string">Fault Output 10</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit1</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4184</Single>
+                                    <Single Name="EditorPositionId" Type="long">4185</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel9_16.Bit2</Single>
+                                      <Single Name="Default" Type="string">Fault Output 11</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit2</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel9_16.Bit2</Single>
+                                        <Single Name="Default" Type="string">Fault Output 11</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit2</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4186</Single>
+                                    <Single Name="EditorPositionId" Type="long">4187</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel9_16.Bit3</Single>
+                                      <Single Name="Default" Type="string">Fault Output 12</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit3</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel9_16.Bit3</Single>
+                                        <Single Name="Default" Type="string">Fault Output 12</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit3</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4188</Single>
+                                    <Single Name="EditorPositionId" Type="long">4189</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel9_16.Bit4</Single>
+                                      <Single Name="Default" Type="string">Fault Output 13</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit4</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel9_16.Bit4</Single>
+                                        <Single Name="Default" Type="string">Fault Output 13</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit4</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4190</Single>
+                                    <Single Name="EditorPositionId" Type="long">4191</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel9_16.Bit5</Single>
+                                      <Single Name="Default" Type="string">Fault Output 14</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit5</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel9_16.Bit5</Single>
+                                        <Single Name="Default" Type="string">Fault Output 14</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit5</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4192</Single>
+                                    <Single Name="EditorPositionId" Type="long">4193</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel9_16.Bit6</Single>
+                                      <Single Name="Default" Type="string">Fault Output 15</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit6</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel9_16.Bit6</Single>
+                                        <Single Name="Default" Type="string">Fault Output 15</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit6</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                  </Single>
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4194</Single>
+                                    <Single Name="EditorPositionId" Type="long">4195</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel9_16.Bit7</Single>
+                                      <Single Name="Default" Type="string">Fault Output 16</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit7</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">TDiscreteOutputStatusChannel9_16.Bit7</Single>
+                                        <Single Name="Default" Type="string">Fault Output 16</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit7</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                  </Single>
+                                </List2>
+                              </Single>
+                              <Null Name="FilterFlags" />
+                              <Single Name="PositionId" Type="long">4178</Single>
+                              <Single Name="EditorPositionId" Type="long">4179</Single>
+                              <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                <Single Name="Namespace" Type="string">local</Single>
+                                <Single Name="Identifier" Type="string">TDiscreteOutputStatus.Byte1</Single>
+                                <Single Name="Default" Type="string">Fault Output Ch. 9-16</Single>
+                              </Single>
+                              <Single Name="Identifier" Type="string">Byte1</Single>
+                              <Single Name="BaseType" Type="string">BYTE</Single>
+                            </Single>
+                            <Single Type="{bd387d12-7a68-42ff-9fa4-1e4e26e0dc37}" Method="IArchivable">
+                              <Single Name="SubElements" Type="{45b6f676-61a0-4c78-a679-8c725851fa1e}" Method="IArchivable">
+                                <List2 Name="elements">
+                                  <Single Type="{1944b378-8867-41f4-b1f4-6e5b1e6547ba}" Method="IArchivable">
+                                    <Null Name="FilterFlags" />
+                                    <Single Name="PositionId" Type="long">4198</Single>
+                                    <Single Name="EditorPositionId" Type="long">4199</Single>
+                                    <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                      <Single Name="Namespace" Type="string">local</Single>
+                                      <Single Name="Identifier" Type="string">TDiscreteOutputStatusMissing24V.Bit0</Single>
+                                      <Single Name="Default" Type="string">Missing 24V</Single>
+                                    </Single>
+                                    <Single Name="Identifier" Type="string">Bit0</Single>
+                                    <Single Name="BaseType" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                                      <Null Name="FilterFlags" />
+                                      <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                                      <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                        <Single Name="Namespace" Type="string">local</Single>
+                                        <Single Name="Identifier" Type="string">TDiscreteOutputStatusMissing24V.Bit0</Single>
+                                        <Single Name="Default" Type="string">Missing 24V</Single>
+                                      </Single>
+                                      <Single Name="Identifier" Type="string">Bit0</Single>
+                                      <Single Name="Type" Type="string">BOOL</Single>
+                                    </Single>
+                                    <Single Name="Type" Type="string">BOOL</Single>
+                                  </Single>
+                                </List2>
+                              </Single>
+                              <Null Name="FilterFlags" />
+                              <Single Name="PositionId" Type="long">4196</Single>
+                              <Single Name="EditorPositionId" Type="long">4197</Single>
+                              <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                                <Single Name="Namespace" Type="string">local</Single>
+                                <Single Name="Identifier" Type="string">TDiscreteOutputStatus.Byte2</Single>
+                                <Single Name="Default" Type="string">Module Status</Single>
+                              </Single>
+                              <Single Name="Identifier" Type="string">Byte2</Single>
+                              <Single Name="BaseType" Type="string">BYTE</Single>
+                            </Single>
+                          </List2>
+                        </Single>
+                        <Null Name="FilterFlags" />
+                        <Single Name="OfflineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                        <Single Name="OnlineAccess" Type="{f7a1fdea-1444-4931-82ab-fdb68bf81bcf}">Read</Single>
+                        <Single Name="PositionId" Type="long">4158</Single>
+                        <Single Name="EditorPositionId" Type="long">4159</Single>
+                        <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                          <Single Name="Namespace" Type="string">local</Single>
+                          <Single Name="Identifier" Type="string">faults</Single>
+                          <Single Name="Default" Type="string">Status</Single>
+                        </Single>
+                        <Single Name="Identifier" Type="string">4000</Single>
+                        <Single Name="TypeName" Type="string">TDiscreteOutputStatus</Single>
+                        <Single Name="LmStructTypeGuid" Type="System.Guid">19a8606a-dc87-5ddf-9ab9-1fe6509ca1c7</Single>
+                      </Single>
+                      <Single Name="ParamType" Type="string">localTypes:TDiscreteOutputStatus</Single>
+                      <Single Name="IndexInDevDesc" Type="long">8</Single>
+                    </Single>
+                    <Single Type="{8c994079-f3c6-4484-9643-9258628feecd}" Method="IArchivable">
+                      <Single Name="Id" Type="uint">7000</Single>
+                      <Single Name="DalaElement" Type="{08a69302-82ff-4bf9-a55d-a6014ee63990}" Method="IArchivable">
+                        <Null Name="FilterFlags" />
+                        <Single Name="PositionId" Type="long">4200</Single>
+                        <Single Name="EditorPositionId" Type="long">4201</Single>
+                        <Single Name="VisibleName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                          <Single Name="Namespace" Type="string">local</Single>
+                          <Single Name="Identifier" Type="string">name</Single>
+                          <Single Name="Default" Type="string">Hot Swap Enable</Single>
+                        </Single>
+                        <Single Name="Identifier" Type="string">7000</Single>
+                        <Single Name="Value" Type="string">FALSE</Single>
+                        <Single Name="Type" Type="string">BOOL</Single>
+                        <Single Name="Default" Type="string">FALSE</Single>
+                      </Single>
+                      <Single Name="ParamType" Type="string">std:BOOL</Single>
+                      <Single Name="IndexInDevDesc" Type="long">9</Single>
+                    </Single>
+                  </List2>
+                  <Single Name="LmGuid" Type="System.Guid">b5912be8-3b30-51c9-afbc-ce7c78ddbc52</Single>
+                  <Null Name="Sections" />
+                  <Single Name="InitOnOnlineChange" Type="bool">False</Single>
+                  <Single Name="AlwaysMapping" Type="bool">False</Single>
+                  <Null Name="EditorName" />
+                  <Single Name="AlwaysMappingMode" Type="{9d1b24fb-5845-4978-8458-564ca7830fec}">OnlyIfUnused</Single>
+                  <Single Name="CreateBitChannels" Type="bool">False</Single>
+                </Single>
+                <Single Name="BusCycleTaskGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+                <Single Name="DriverInfo" Type="{4f958885-8d0a-4b58-83b6-29cfd1c9cfca}" Method="IArchivable">
+                  <List Name="RequiredLibs" Type="System.Collections.ArrayList" />
+                  <Null Name="RequiredTasks" />
+                  <Single Name="NeedsBusCycle" Type="bool">True</Single>
+                  <Single Name="BusCycleTask" Type="string" />
+                  <Single Name="IoApp" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+                  <Single Name="IoAppSet" Type="bool">False</Single>
+                  <Array Name="PositionIds" Type="long">BxAAAAAAAAAIEAAAAAAAAAkQAAAAAAAA</Array>
+                  <Single Name="UseSlowestTask" Type="bool">False</Single>
+                  <Single Name="NeedsBusCycleBeforeRead" Type="bool">False</Single>
+                  <Single Name="GenerateForceVariables" Type="bool">False</Single>
+                  <Single Name="EnableDiagnosis" Type="bool">False</Single>
+                  <Single Name="AdditionalParameterSetting" Type="uint">0</Single>
+                  <Single Name="ShowWarningsAsErrors" Type="bool">False</Single>
+                  <Single Name="DiagnosisCheckboxMode" Type="{96a7290c-b036-44e1-a965-c279cddf134b}">Enabled</Single>
+                  <Single Name="SkipOverlapCheck" Type="bool">False</Single>
+                  <Single Name="SymbolicAccessMode" Type="{866ccdec-84a7-4590-aeab-383c7bd79437}">Disabled</Single>
+                  <Single Name="OnlineChangeDevice" Type="{e1779e08-585f-4d22-83e1-f36476fd1df5}">Hidden</Single>
+                  <Single Name="SupportOnlineChange" Type="bool">False</Single>
+                  <Single Name="DeviceScanSupported" Type="bool">False</Single>
+                  <Single Name="DeviceNominateSupported" Type="bool">False</Single>
+                  <Single Name="DeviceIdentifySupported" Type="bool">False</Single>
+                  <Single Name="DeviceUploadDescriptionSupported" Type="bool">False</Single>
+                  <Single Name="UpdateIOsInStop" Type="bool">False</Single>
+                  <Single Name="StopResetBehaviourSetting" Type="{f333ad6d-dc68-4baa-a3a3-20be74eb2e18}">KeepCurrentValues</Single>
+                  <Single Name="StopResetBehaviourUserProgram" Type="string" />
+                  <Single Name="BusCycleTaskGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+                  <Single Name="PlcAlwaysMapping" Type="bool">False</Single>
+                  <Single Name="PlCAlwaysMappingMode" Type="{9d1b24fb-5845-4978-8458-564ca7830fec}">OnlyIfUnused</Single>
+                </Single>
+                <List Name="CustomItems" Type="{7d23305a-7bb9-46e6-b58b-01ea5694add1}" />
+                <Single Name="ModuleId" Type="int">-1</Single>
+                <Null Name="IoUpdateTask" />
+                <List Name="AdditionalInterfaces" Type="System.Collections.ArrayList" />
+                <List Name="Constraints" Type="System.Collections.ArrayList" />
+                <Single Name="hideInStatusPage" Type="bool">False</Single>
+                <Single Name="updateAllowed" Type="bool">True</Single>
+                <Single Name="fixedInputAddress" Type="string" />
+                <Single Name="fixedOutputAddress" Type="string" />
+                <Single Name="DownloadParamsDevDescOrder" Type="bool">False</Single>
+                <List Name="AllowOnlyDevices" Type="System.Collections.ArrayList" />
+                <Single Name="InitialStatusFlag" Type="uint">1</Single>
+                <Single Name="UseBlobInitConst" Type="bool">False</Single>
+                <Single Name="AlwaysMappingMode" Type="{9d1b24fb-5845-4978-8458-564ca7830fec}">OnlyIfUnused</Single>
+                <Single Name="ConnectorGroup" Type="uint">0</Single>
+                <Array Name="AllowedPages" Type="string" />
+                <Single Name="AlwaysMapping" Type="bool">False</Single>
+                <Single Name="Client" Type="string" />
+                <Single Name="MaxInputSize" Type="uint">0</Single>
+                <Single Name="MaxOutputSize" Type="uint">0</Single>
+                <Single Name="MaxInOutputSize" Type="uint">0</Single>
+                <Single Name="ClientTypeGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+                <Single Name="ClientConnectorInterface" Type="string" />
+                <Single Name="ClientConnectorId" Type="int">-1</Single>
+                <Single Name="AlwaysMappingDisabled" Type="bool">False</Single>
+              </Single>
+            </List>
+          </Single>
+          <Single Name="Attributes" Type="{1fdbedd8-b518-4ebd-99df-805f2f77c071}" Method="IArchivable">
+            <Dictionary Type="System.Collections.Hashtable" Name="Attributes" />
+          </Single>
+          <Single Name="CommunicationSettings" Type="{58f2b04d-505d-4589-9fcf-0ec83491f9b2}" Method="IArchivable">
+            <Single Name="SaveLocally" Type="bool">False</Single>
+            <Single Name="CommunicationSettingFilter" Type="int">1</Single>
+            <Single Name="CommunicationSettingSorting" Type="int">0</Single>
+            <Single Name="TrackingMode" Type="int">5</Single>
+            <Single Name="GatewayGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+            <Null Name="Address" />
+            <Single Name="PromptAtLogin" Type="bool">False</Single>
+            <Single Name="SimulationMode" Type="bool">False</Single>
+            <Single Name="SecureOnlineMode" Type="bool">False</Single>
+            <Single Name="SecureOnlineModeExplicitelySet" Type="bool">False</Single>
+            <Single Name="Name" Type="string" />
+            <Single Name="MonitoringIntervalMsec" Type="int">200</Single>
+            <Null Name="ScanInformation" />
+            <Single Name="IsCommunicationEncrypted" Type="bool">False</Single>
+            <Single Name="IsDefaultNameTrackingFromScanActive" Type="bool">False</Single>
+          </Single>
+          <Single Name="IoProviderBase" Type="{848f25ec-eecf-4290-8329-7f6500fd2e0f}" Method="IArchivable">
+            <Array Name="UserBaseAddress" Type="string">
+              <Null />
+              <Null />
+              <Null />
+            </Array>
+          </Single>
+          <Single Name="GuidBusCycleTask" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+          <Single Name="DriverInfo" Type="{4f958885-8d0a-4b58-83b6-29cfd1c9cfca}" Method="IArchivable">
+            <List Name="RequiredLibs" Type="System.Collections.ArrayList" />
+            <Null Name="RequiredTasks" />
+            <Single Name="NeedsBusCycle" Type="bool">False</Single>
+            <Single Name="BusCycleTask" Type="string" />
+            <Single Name="IoApp" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+            <Single Name="IoAppSet" Type="bool">False</Single>
+            <Array Name="PositionIds" Type="long">ARAAAAAAAAACEAAAAAAAAAMQAAAAAAAA</Array>
+            <Single Name="UseSlowestTask" Type="bool">False</Single>
+            <Single Name="NeedsBusCycleBeforeRead" Type="bool">False</Single>
+            <Single Name="GenerateForceVariables" Type="bool">False</Single>
+            <Single Name="EnableDiagnosis" Type="bool">False</Single>
+            <Single Name="AdditionalParameterSetting" Type="uint">0</Single>
+            <Single Name="ShowWarningsAsErrors" Type="bool">False</Single>
+            <Single Name="DiagnosisCheckboxMode" Type="{96a7290c-b036-44e1-a965-c279cddf134b}">Enabled</Single>
+            <Single Name="SkipOverlapCheck" Type="bool">False</Single>
+            <Single Name="SymbolicAccessMode" Type="{866ccdec-84a7-4590-aeab-383c7bd79437}">Disabled</Single>
+            <Single Name="OnlineChangeDevice" Type="{e1779e08-585f-4d22-83e1-f36476fd1df5}">Hidden</Single>
+            <Single Name="SupportOnlineChange" Type="bool">False</Single>
+            <Single Name="DeviceScanSupported" Type="bool">False</Single>
+            <Single Name="DeviceNominateSupported" Type="bool">False</Single>
+            <Single Name="DeviceIdentifySupported" Type="bool">False</Single>
+            <Single Name="DeviceUploadDescriptionSupported" Type="bool">False</Single>
+            <Single Name="UpdateIOsInStop" Type="bool">False</Single>
+            <Single Name="StopResetBehaviourSetting" Type="{f333ad6d-dc68-4baa-a3a3-20be74eb2e18}">KeepCurrentValues</Single>
+            <Single Name="StopResetBehaviourUserProgram" Type="string" />
+            <Single Name="BusCycleTaskGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+            <Single Name="PlcAlwaysMapping" Type="bool">False</Single>
+            <Single Name="PlCAlwaysMappingMode" Type="{9d1b24fb-5845-4978-8458-564ca7830fec}">OnlyIfUnused</Single>
+          </Single>
+          <List Name="CustomItems" Type="{7d23305a-7bb9-46e6-b58b-01ea5694add1}" />
+          <Single Name="IoConfigGlobalsGuid" Type="System.Guid">774812f2-b3cd-5bcf-921d-1fe88e7ef7ee</Single>
+          <Single Name="IoConfigGlobalsMappingGuid" Type="System.Guid">d20cf6b8-04e5-5931-8b0f-6cbcc0672d13</Single>
+          <Single Name="IoConfigVarConfigGuid" Type="System.Guid">5d48e9fa-6de6-5963-84ed-8f4f9fcbbbd2</Single>
+          <Single Name="IoConfigErrorPouGuid" Type="System.Guid">f810c502-ec20-5f95-8148-2c2e62617d7f</Single>
+          <Single Name="ModuleId" Type="int">-1</Single>
+          <Null Name="IoUpdateTask" />
+          <Array Name="FunctionalChildren" Type="System.Guid" />
+          <Null Name="UserManagement" />
+          <Null Name="RightsManagement" />
+          <Single Name="showParamsInDevDescOrder" Type="bool">False</Single>
+          <Single Name="fixedInputAddress" Type="string" />
+          <Single Name="fixedOutputAddress" Type="string" />
+          <Single Name="HostObjectGuid" Type="System.Guid">1de4097d-eaeb-415f-b7d0-2d3e89584c22</Single>
+          <Single Name="DownloadParamsDevDescOrder" Type="bool">False</Single>
+          <Single Name="CreateBitChannels" Type="bool">False</Single>
+          <Null Name="AdditionalStringTable" />
+          <Null Name="OnlineHelpUrl" />
+          <Single Name="InteractiveLoginMode" Type="int">-1</Single>
+          <Single Name="UseDeviceApplicationStructure" Type="bool">False</Single>
+          <Single Name="AllowSymbolicVarAccessInSyncWithIecCycle" Type="bool">False</Single>
+          <Single Name="LogicalDeviceList" Type="{ec1f8a3a-98c6-404c-883e-ce9e54b42542}" Method="IArchivable">
+            <List Name="InnerList" Type="System.Collections.ArrayList" />
+          </Single>
+          <Single Name="LogicalLanguageModelPositionId" Type="long">-1</Single>
+          <List Name="SupportedLogicalBusSystems" Type="System.Collections.ArrayList" />
+          <Single Name="MappingPossible" Type="bool">False</Single>
+          <Single Name="HidePropertiesDialog" Type="bool">False</Single>
+          <Null Name="PlaceholderResolution" />
+          <Null Name="RedirectedPlaceholderResolution" />
+        </Single>
+        <Single Name="ConnectorList" Type="{52a6325f-063a-4748-86b6-ec8aa02d3232}" Method="IArchivable">
+          <List Name="InnerList" Type="System.Collections.ArrayList">
+            <Single Type="{850f737d-2abf-45f4-89c1-63ed6b29593d}" Method="IArchivable">
+              <Single Name="VisibleInterfaceName" Type="{35cf7b1a-a4cd-490b-8ebe-385e61fcc6d9}" Method="IArchivable">
+                <Single Name="Default" Type="string">Facts.Backplane</Single>
+              </Single>
+              <Single Name="ConnectorObjectGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+              <Single Name="IsExplicit" Type="bool">False</Single>
+              <Single Name="ModuleType" Type="ushort">0</Single>
+              <Single Name="Interface" Type="string">Facts.Backplane</Single>
+              <Single Name="Role" Type="{6827a808-5967-49c4-a827-10f6c446e075}">Child</Single>
+              <Single Name="ConnectorId" Type="int">1</Single>
+              <Single Name="Hostpath" Type="int">-1</Single>
+              <Single Name="Adapters" Type="{1da2f14a-1c63-4268-9171-3b6869b8ccd6}" Method="IArchivable">
+                <List Name="Adapters" Type="System.Collections.ArrayList">
+                  <Single Type="{6d49a564-d0d1-4914-86ee-4465387ab144}" Method="IArchivable">
+                    <Single Name="AllowEmptySlot" Type="bool">False</Single>
+                    <Null Name="DefaultModules" />
+                    <Array Name="Modules" Type="System.Guid">
+                      <Single Type="System.Guid">c4aefb88-c47b-44ad-b277-03a00c3ba861</Single>
+                    </Array>
+                    <Single Name="IncludeSlotNumber" Type="bool">False</Single>
+                    <Single Name="StartSlotNumber" Type="uint">0</Single>
+                    <Null Name="SlotNames" />
+                    <Single Name="HiddenSlot" Type="bool">False</Single>
+                  </Single>
+                </List>
+              </Single>
+              <Single Name="HostParameterSet" Type="{abc12bfe-e34e-4b2c-a058-42c6e7e03a13}" Method="IArchivable">
+                <List2 Name="Params" />
+                <Single Name="LmGuid" Type="System.Guid">4fec49bf-3fb5-5f86-9d5c-0f67f4732057</Single>
+                <Null Name="Sections" />
+                <Single Name="InitOnOnlineChange" Type="bool">False</Single>
+                <Single Name="AlwaysMapping" Type="bool">False</Single>
+                <Null Name="EditorName" />
+                <Single Name="AlwaysMappingMode" Type="{9d1b24fb-5845-4978-8458-564ca7830fec}">OnlyIfUnused</Single>
+                <Single Name="CreateBitChannels" Type="bool">False</Single>
+              </Single>
+              <Single Name="BusCycleTaskGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+              <Single Name="DriverInfo" Type="{4f958885-8d0a-4b58-83b6-29cfd1c9cfca}" Method="IArchivable">
+                <List Name="RequiredLibs" Type="System.Collections.ArrayList" />
+                <Null Name="RequiredTasks" />
+                <Single Name="NeedsBusCycle" Type="bool">False</Single>
+                <Single Name="BusCycleTask" Type="string" />
+                <Single Name="IoApp" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+                <Single Name="IoAppSet" Type="bool">False</Single>
+                <Array Name="PositionIds" Type="long" />
+                <Single Name="UseSlowestTask" Type="bool">False</Single>
+                <Single Name="NeedsBusCycleBeforeRead" Type="bool">False</Single>
+                <Single Name="GenerateForceVariables" Type="bool">False</Single>
+                <Single Name="EnableDiagnosis" Type="bool">False</Single>
+                <Single Name="AdditionalParameterSetting" Type="uint">0</Single>
+                <Single Name="ShowWarningsAsErrors" Type="bool">False</Single>
+                <Single Name="DiagnosisCheckboxMode" Type="{96a7290c-b036-44e1-a965-c279cddf134b}">Enabled</Single>
+                <Single Name="SkipOverlapCheck" Type="bool">False</Single>
+                <Single Name="SymbolicAccessMode" Type="{866ccdec-84a7-4590-aeab-383c7bd79437}">Disabled</Single>
+                <Single Name="OnlineChangeDevice" Type="{e1779e08-585f-4d22-83e1-f36476fd1df5}">Hidden</Single>
+                <Single Name="SupportOnlineChange" Type="bool">False</Single>
+                <Single Name="DeviceScanSupported" Type="bool">False</Single>
+                <Single Name="DeviceNominateSupported" Type="bool">False</Single>
+                <Single Name="DeviceIdentifySupported" Type="bool">False</Single>
+                <Single Name="DeviceUploadDescriptionSupported" Type="bool">False</Single>
+                <Single Name="UpdateIOsInStop" Type="bool">False</Single>
+                <Single Name="StopResetBehaviourSetting" Type="{f333ad6d-dc68-4baa-a3a3-20be74eb2e18}">KeepCurrentValues</Single>
+                <Single Name="StopResetBehaviourUserProgram" Type="string" />
+                <Single Name="BusCycleTaskGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+                <Single Name="PlcAlwaysMapping" Type="bool">False</Single>
+                <Single Name="PlCAlwaysMappingMode" Type="{9d1b24fb-5845-4978-8458-564ca7830fec}">OnlyIfUnused</Single>
+              </Single>
+              <List Name="CustomItems" Type="{7d23305a-7bb9-46e6-b58b-01ea5694add1}" />
+              <Single Name="ModuleId" Type="int">-1</Single>
+              <Null Name="IoUpdateTask" />
+              <List Name="AdditionalInterfaces" Type="System.Collections.ArrayList" />
+              <List Name="Constraints" Type="System.Collections.ArrayList" />
+              <Single Name="hideInStatusPage" Type="bool">False</Single>
+              <Single Name="updateAllowed" Type="bool">True</Single>
+              <Single Name="fixedInputAddress" Type="string" />
+              <Single Name="fixedOutputAddress" Type="string" />
+              <Single Name="DownloadParamsDevDescOrder" Type="bool">False</Single>
+              <List Name="AllowOnlyDevices" Type="System.Collections.ArrayList" />
+              <Single Name="InitialStatusFlag" Type="uint">1</Single>
+              <Single Name="UseBlobInitConst" Type="bool">False</Single>
+              <Single Name="AlwaysMappingMode" Type="{9d1b24fb-5845-4978-8458-564ca7830fec}">OnlyIfUnused</Single>
+              <Single Name="ConnectorGroup" Type="uint">0</Single>
+              <Array Name="AllowedPages" Type="string" />
+              <Single Name="AlwaysMapping" Type="bool">False</Single>
+              <Single Name="Client" Type="string" />
+              <Single Name="MaxInputSize" Type="uint">0</Single>
+              <Single Name="MaxOutputSize" Type="uint">0</Single>
+              <Single Name="MaxInOutputSize" Type="uint">0</Single>
+              <Single Name="ClientTypeGuid" Type="System.Guid">00000000-0000-0000-0000-000000000000</Single>
+              <Single Name="ClientConnectorInterface" Type="string" />
+              <Single Name="ClientConnectorId" Type="int">-1</Single>
+              <Single Name="AlwaysMappingDisabled" Type="bool">False</Single>
+            </Single>
+          </List>
+        </Single>
+        <Single Name="AllowEmpty" Type="bool">True</Single>
+        <Single Name="showParamsInDevDescOrder" Type="bool">False</Single>
+        <Single Name="IsPlaceholderObject" Type="bool">False</Single>
+      </Single>
+      <Single Name="ParentSVNodeGuid" Type="System.Guid">c4aefb88-c47b-44ad-b277-03a00c3ba861</Single>
+      <Array Name="Path" Type="string">
+        <Single Type="string">P2CDS622</Single>
+        <Single Type="string">P2_07B</Single>
+      </Array>
+      <Single Name="Index" Type="int">3</Single>
+    </Single>
